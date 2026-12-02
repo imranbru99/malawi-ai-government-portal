@@ -1,0 +1,503 @@
+{
+  "name": "Malawi",
+  "slug": "malawi",
+  "iso2": "MW",
+  "accent": "#CE1126",
+  "capital": "Lilongwe",
+  "officialName": "Republic of Malawi",
+  "tagline": "Lilongwe desks for the Ministry of Health and the National Registration Bureau",
+  "population": "≈21 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Chichewa"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "District hospital steps written for the Ministry of Health",
+    "National Registration Bureau questions pointed at Homeland Security",
+    "Real Northern, Central, and Southern Region routing into districts"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "homeland-security",
+    "agriculture",
+    "local-government"
+  ],
+  "nationalFocus": "Sending health-center, MANEB, and national-identity files to the Lilongwe ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "Traditional authority"
+    ],
+    "regions": [
+      {
+        "name": "Northern Region",
+        "districts": [
+          {
+            "name": "Mzimba",
+            "areas": [
+              "Mzuzu",
+              "Ekwendeni",
+              "Embangweni"
+            ]
+          },
+          {
+            "name": "Karonga",
+            "areas": [
+              "Karonga",
+              "Chilumba",
+              "Kaporo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Region",
+        "districts": [
+          {
+            "name": "Lilongwe",
+            "areas": [
+              "City Centre",
+              "Area 47",
+              "Kawale"
+            ]
+          },
+          {
+            "name": "Dedza",
+            "areas": [
+              "Dedza",
+              "Linthipe",
+              "Mayani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern Region",
+        "districts": [
+          {
+            "name": "Blantyre",
+            "areas": [
+              "Limbe",
+              "Ndirande",
+              "Sunnyside"
+            ]
+          },
+          {
+            "name": "Zomba",
+            "areas": [
+              "Zomba",
+              "Matawale",
+              "Chinamwali"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The elected president is head of state and head of government and appoints the cabinet.",
+  "executive": "President Peter Mutharika is head of state and head of government. Verified 2 December 2026.",
+  "repoDescription": "Malawi citizen desk for President Peter Mutharika's cabinet, the Ministry of Health, and the National Registration Bureau.",
+  "sources": [
+    "https://www.malawi.gov.mw/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Malawi"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs central hospitals, district hospitals, and health centers.",
+      "services": [
+        {
+          "name": "Health center file",
+          "description": "A patient opens a file at a health center Residents of Malawi file this with Ministry of Health."
+        },
+        {
+          "name": "Referral to a central hospital",
+          "description": "A district hospital refers a patient to Queen Elizabeth or Kamuzu Central Residents of Malawi file this with Ministry of Health."
+        },
+        {
+          "name": "Child health passport",
+          "description": "A clinic updates the child health passport Residents of Malawi file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts Health center file when the applicant lives outside the main city",
+        "A Referral to a central hospital file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child health passport after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health center file packet, matching the civil identity record.",
+        "Scan Referral to a central hospital supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a health center Residents of Malawi file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health center file form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health center file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs public schools and works with the Malawi National Examinations Board.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public primary or secondary school Residents of Malawi file this with Ministry of Education."
+        },
+        {
+          "name": "MSCE result",
+          "description": "A candidate requests a Malawi School Certificate of Education result Residents of Malawi file this with Ministry of Education."
+        },
+        {
+          "name": "Teacher deployment",
+          "description": "A teacher asks which school the deployment names Residents of Malawi file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts Public school place when the applicant lives outside the main city",
+        "A MSCE result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher deployment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan MSCE result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public primary or secondary school Residents of Malawi file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economic Affairs",
+      "icon": "Banknote",
+      "description": "Finance and Economic Affairs oversees the Malawi Revenue Authority Residents of Malawi use Ministry of Finance and Economic Affairs for this work.",
+      "services": [
+        {
+          "name": "TPIN registration",
+          "description": "A person or business obtains a taxpayer identification from the Malawi Revenue Authority Residents of Malawi file this with Ministry of Finance and Economic Affairs."
+        },
+        {
+          "name": "Income return",
+          "description": "A taxpayer files the income return Residents of Malawi file this with Ministry of Finance and Economic Affairs."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "A contractor requests a tax-clearance certificate Residents of Malawi file this with Ministry of Finance and Economic Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts TPIN registration when the applicant lives outside the main city",
+        "A Income return file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the TPIN registration packet, matching the civil identity record.",
+        "Scan Income return supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "TPIN registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business obtains a taxpayer identification from the Malawi Revenue Authority Residents of Malawi file this with Ministry of Finance and Economic Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the TPIN registration form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge TPIN registration at Ministry of Finance and Economic Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "homeland-security",
+      "name": "Ministry of Homeland Security",
+      "icon": "Shield",
+      "description": "Homeland Security oversees the National Registration Bureau and the police Residents of Malawi use Ministry of Homeland Security for this work.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card at the National Registration Bureau Residents of Malawi file this with Ministry of Homeland Security."
+        },
+        {
+          "name": "Birth certificate",
+          "description": "Parents register a birth Residents of Malawi file this with Ministry of Homeland Security."
+        },
+        {
+          "name": "Police report",
+          "description": "A resident obtains a police report number Residents of Malawi file this with Ministry of Homeland Security."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts National identity card when the applicant lives outside the main city",
+        "A Birth certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National identity card packet, matching the civil identity record.",
+        "Scan Birth certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the national identity card at the National Registration Bureau Residents of Malawi file this with Ministry of Homeland Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National identity card form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National identity card at Ministry of Homeland Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture runs extension and the Affordable Inputs Programme Residents of Malawi use Ministry of Agriculture for this work.",
+      "services": [
+        {
+          "name": "Affordable Inputs Programme",
+          "description": "A farming household checks whether they are on the Affordable Inputs Programme list Residents of Malawi file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Extension visit",
+          "description": "A farmer asks the extension planning area for a visit Residents of Malawi file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Livestock dip",
+          "description": "A keeper asks when the dip tank round is scheduled Residents of Malawi file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts Affordable Inputs Programme when the applicant lives outside the main city",
+        "A Extension visit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock dip after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Affordable Inputs Programme packet, matching the civil identity record.",
+        "Scan Extension visit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Affordable Inputs Programme",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farming household checks whether they are on the Affordable Inputs Programme list Residents of Malawi file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Affordable Inputs Programme form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Affordable Inputs Programme at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government",
+      "name": "Ministry of Local Government",
+      "icon": "Landmark",
+      "description": "Local Government supervises city, municipal, and district councils Residents of Malawi use Ministry of Local Government for this work.",
+      "services": [
+        {
+          "name": "City rates",
+          "description": "A property owner asks the city council about rates Residents of Malawi file this with Ministry of Local Government."
+        },
+        {
+          "name": "Market fee",
+          "description": "A trader asks which council office collects the market fee Residents of Malawi file this with Ministry of Local Government."
+        },
+        {
+          "name": "Chief's letter",
+          "description": "A resident asks which traditional authority letter a council form needs Residents of Malawi file this with Ministry of Local Government."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts City rates when the applicant lives outside the main city",
+        "A Market fee file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Chief's letter after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the City rates packet, matching the civil identity record.",
+        "Scan Market fee supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "City rates",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A property owner asks the city council about rates Residents of Malawi file this with Ministry of Local Government."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the City rates form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge City rates at Ministry of Local Government and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-public-works",
+      "name": "Ministry of Transport and Public Works",
+      "icon": "Bus",
+      "description": "Transport and Public Works licenses drivers and maintains roads Residents of Malawi use Ministry of Transport and Public Works for this work.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers apply for or renew a driving licence Residents of Malawi file this with Ministry of Transport and Public Works."
+        },
+        {
+          "name": "Vehicle certificate of fitness",
+          "description": "Owners obtain a certificate of fitness Residents of Malawi file this with Ministry of Transport and Public Works."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A district reports a failed road Residents of Malawi file this with Ministry of Transport and Public Works."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle certificate of fitness file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road damage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle certificate of fitness supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers apply for or renew a driving licence Residents of Malawi file this with Ministry of Transport and Public Works."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry of Transport and Public Works and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The Ministry of Energy sets policy for ESCOM, the electricity utility Residents of Malawi use Ministry of Energy for this work.",
+      "services": [
+        {
+          "name": "ESCOM connection",
+          "description": "A household applies for an ESCOM connection Residents of Malawi file this with Ministry of Energy."
+        },
+        {
+          "name": "Prepaid meter query",
+          "description": "A customer asks about a prepaid meter Residents of Malawi file this with Ministry of Energy."
+        },
+        {
+          "name": "Outage report",
+          "description": "A township reports an outage Residents of Malawi file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Malawi, which counter accepts ESCOM connection when the applicant lives outside the main city",
+        "A Prepaid meter query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the ESCOM connection packet, matching the civil identity record.",
+        "Scan Prepaid meter query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "ESCOM connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for an ESCOM connection Residents of Malawi file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the ESCOM connection form must match the identity document Malawi already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge ESCOM connection at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
